@@ -1,0 +1,1 @@
+# WhatsApp-Do-rulama-gerek
